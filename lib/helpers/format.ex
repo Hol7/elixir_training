@@ -1,5 +1,4 @@
-defmodule Helpers.Format  do
-
+defmodule Helpers.Format do
   def trim_text(text) do
     String.trim(text)
   end
@@ -10,11 +9,11 @@ defmodule Helpers.Format  do
     # final_text = String.replace(lowercase_text, " ", "-")
 
     # final_text
-    String|>dbg()
+    String |> dbg()
+
     String.trim(text)
     |> String.downcase()
     |> IO.inspect()
     |> String.replace(" ", "-")
   end
-
 end
